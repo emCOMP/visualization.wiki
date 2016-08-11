@@ -1,0 +1,1 @@
+Tweets are organized into 2 primary abstractions of a set: an Event or a Subset.
