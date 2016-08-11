@@ -1,5 +1,4 @@
 * [User's Guide](User's Guide)
- * [Accounts](Accounts)
 * [Pages](Pages)
  * [Dataset Table](Dataset Table)
  * [Timeseries Charts](Timeseries Charts)
