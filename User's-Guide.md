@@ -1,7 +1,7 @@
 This is a guide for using the visualization tools to gain insights on Twitter behavior in finite collections.
 
 ## Portal
-When you open the website, you will be taken to a page that directs you to the four primary webpages.
+When you open the website, you will be taken to a page that directs you to the four primary webpages. Click on one of the links to go to a particular webpage.
 
 > [http://misinfo.somelab.net/analysis/](http://misinfo.somelab.net/analysis/)
 
