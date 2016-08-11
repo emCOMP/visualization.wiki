@@ -1,0 +1,1 @@
+This is a guide for using the visualization tools to gain insights on Twitter behavior in finite collections.
