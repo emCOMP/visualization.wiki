@@ -4,5 +4,5 @@
  * [Timeseries Charts](Timeseries Charts)
  * [Annotated Tweets Reliability Report](Annotated Tweets Reliability Report)
  * [Feature Distribution Tables](Feature Distribution Tables)
-* Princples
+* Principles
  * [Dataset Abstraction](Dataset Abstraction)
